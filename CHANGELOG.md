@@ -1,5 +1,11 @@
 # Changelog
 
+## [8.15.2] 2026-12-01
+
+### Changed
+
+- [TD-8673] Update `libcluster` to 3.6.1, a security release. The Gossip strategy no longer decodes network datagrams as arbitrary Erlang terms, which could exhaust the atom table
+
 ## [8.15.1] 2026-11-25
 
 ### Changed
