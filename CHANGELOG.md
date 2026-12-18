@@ -1,5 +1,11 @@
 # Changelog
 
+## [8.15.3] 2026-12-18
+
+### Changed
+
+- [TD-8673] Release the tracked `AGENTS.md` and `CLAUDE.md` (TD-8778) under a tag, so td-core and the services pin the tip of `main`
+
 ## [8.15.2] 2026-12-01
 
 ### Changed
